@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  I build and study software close to the systems it runs on: distributed workloads, access control, and reliable software experimentation.
+  I study how distributed systems handle uneven workloads, duplicate messages, and competing priorities.
 </p>
 
 ## About Me
@@ -26,11 +26,13 @@ I enjoy tracing behavior through source code, separating implemented functionali
 
 ## Featured Projects
 
-**[RAG Revocation Research](https://github.com/seneca-c137/rag-revocation-research)**
+**[Eventflow](https://github.com/seneca-c137/eventflow)**
 
-A Java prototype that keeps document access decisions current in a simulated RAG pipeline, so a revoked user or role cannot keep access to a cached document.
+I built Eventflow to explore how an order processor can prioritize urgent work while keeping older orders moving. It stores orders in PostgreSQL, gives overdue events a turn at dispatch, and sends event IDs through RabbitMQ to concurrent workers. A transaction keeps each order’s outcome unique even when a message arrives twice.
 
-Stack: `Java 21` · `Maven` · `JUnit 5` · `Jackson` · `Python`
+I use k6 to generate order traffic and Grafana to track JVM memory through Prometheus.
+
+**Stack** · `Java 21` · `Spring Boot` · `PostgreSQL` · `RabbitMQ` · `Docker Compose` · `Prometheus` · `Grafana`
 
 **[Distributed LLM Fine-Tuning Scheduler](https://github.com/seneca-c137/distributed-llm-finetuning-schedule)**
 
@@ -41,8 +43,8 @@ Stack: `Rust` · `Cargo` · `Python` · `psutil` · `Serde` · `TCP/NDJSON`
 ## Engineering Practices
 
 - Trace edge cases through source code and reproduce behavior with focused tests.
-- Design experiments for cache revalidation, permission transitions, and revocation.
-- Write JUnit and Python tests for authorization, retrieval, metadata filtering, caching, and synthetic datasets.
+- Test duplicate submissions, message redelivery, and priority scheduling with JUnit and real PostgreSQL and RabbitMQ services.
+- Compare worker configurations under the same workload and check that each completed order has one committed outcome.
 - Export raw observations and reproducibility metadata for repeatable analysis.
 - Distinguish implemented functionality from planned architecture and research goals.
 - Use Git branches and focused diffs to keep changes reviewable.
