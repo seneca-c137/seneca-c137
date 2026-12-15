@@ -47,6 +47,11 @@ Stack: `Rust` · `Cargo` · `Python` · `psutil` · `Serde` · `TCP/NDJSON`
 - Distinguish implemented functionality from planned architecture and research goals.
 - Use Git branches and focused diffs to keep changes reviewable.
 
+## GitHub Activity
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=seneca-c137&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+
 ## Contact
 
 **GitHub:** [github.com/seneca-c137](https://github.com/seneca-c137) · **Email:** [kishor.152007@gmail.com](mailto:kishor.152007@gmail.com)
