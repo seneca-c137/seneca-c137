@@ -34,11 +34,14 @@ I use k6 to generate order traffic and Grafana to track JVM memory through Prome
 
 **Stack** · `Java 21` · `Spring Boot` · `PostgreSQL` · `RabbitMQ` · `Docker Compose` · `Prometheus` · `Grafana`
 
-**[Distributed LLM Fine-Tuning Scheduler](https://github.com/seneca-c137/distributed-llm-finetuning-schedule)**
+**[Revocation-Aware Access Control for RAG](https://github.com/seneca-c137/rag-revocation-research)**
 
-A Rust research project exploring periodic, adaptive workload redistribution across heterogeneous workers to reduce straggler delays at synchronization boundaries.
+I built a Java research prototype to study how document access stays current when user or role permissions change. It combines role and attribute checks, metadata filtering, and cached-document revalidation to exclude documents after access is revoked.
 
-Stack: `Rust` · `Cargo` · `Python` · `psutil` · `Serde` · `TCP/NDJSON`
+I evaluate retrieval and revocation behavior with seeded synthetic datasets and export audit records and experiment results for analysis. The prototype uses in-memory lexical retrieval.
+
+**Stack** · `Java 21` · `Maven` · `JUnit 5` · `Jackson` · `Python` · `Matplo
+
 
 ## Engineering Practices
 
