@@ -42,6 +42,13 @@ I evaluate retrieval and revocation behavior with seeded synthetic datasets and 
 
 **Stack** · `Java 21` · `Maven` · `JUnit 5` · `Jackson` · `Python` · `Matplo
 
+## ![Open Source Contributions](https://img.shields.io/badge/Open_Source_Contributions-238636?style=for-the-badge)
+
+- **[Spring Check — PR #15](https://github.com/Siddardha-CH/spring-check/pull/15)** · ✅ **Merged**  
+  Added empty Java catch-block detection, tests, and documentation.
+
+- **[Jenkins DORA Metrics Plugin — PR #92](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/pull/92)** · ✅ **Merged**  
+  Fixed the default dashboard date range to match the 30-day preset and added a regression test.
 
 ## Engineering Practices
 
