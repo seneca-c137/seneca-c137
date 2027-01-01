@@ -50,14 +50,11 @@ I evaluate retrieval and revocation behavior with seeded synthetic datasets and 
 - **[Jenkins DORA Metrics Plugin — PR #92](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/pull/92)** · ✅ **Merged**  
   Fixed the default dashboard date range to match the 30-day preset and added a regression test.
 
-## Engineering Practices
+  ## Opportunities
 
-- Trace edge cases through source code and reproduce behavior with focused tests.
-- Test duplicate submissions, message redelivery, and priority scheduling with JUnit and real PostgreSQL and RabbitMQ services.
-- Compare worker configurations under the same workload and check that each completed order has one committed outcome.
-- Export raw observations and reproducibility metadata for repeatable analysis.
-- Distinguish implemented functionality from planned architecture and research goals.
-- Use Git branches and focused diffs to keep changes reviewable.
+I’m looking for Java backend and software engineering opportunities, with a particular interest in distributed systems and microservices.
+
+My projects focus on asynchronous processing, reliable messaging, database transactions, access control, and performance measurement.
 
 ## GitHub Activity
 
@@ -66,8 +63,7 @@ I evaluate retrieval and revocation behavior with seeded synthetic datasets and 
 
 ## Contact
 
-**GitHub:** [github.com/seneca-c137](https://github.com/seneca-c137) · **Email:** [kishor.152007@gmail.com](mailto:kishor.152007@gmail.com)
-
+[Email](mailto:kishor.152007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kishore-p-4a9062371/) · [Resume](Kishore_P_Resume.pdf)
 ---
 
 <p align="center"><strong>Build carefully. Measure honestly. Improve continuously.</strong></p>
