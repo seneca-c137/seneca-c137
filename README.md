@@ -50,7 +50,7 @@ I evaluate retrieval and revocation behavior with seeded synthetic datasets and 
 - **[Jenkins DORA Metrics Plugin — PR #92](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/pull/92)** · ✅ **Merged**  
   Fixed the default dashboard date range to match the 30-day preset and added a regression test.
 
-  ## Opportunities
+## Opportunities
 
 I’m looking for Java backend and software engineering opportunities, with a particular interest in distributed systems and microservices.
 
@@ -63,7 +63,7 @@ My projects focus on asynchronous processing, reliable messaging, database trans
 
 ## Contact
 
-[Email](mailto:kishor.152007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kishore-p-4a9062371/) · [Resume](Kishore_P_Resume.pdf)
+<sub>[Email](mailto:kishor.152007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kishore-p-4a9062371/) · [Resume](Kishore_P_Resume.pdf)</sub>
 ---
 
 <p align="center"><strong>Build carefully. Measure honestly. Improve continuously.</strong></p>
